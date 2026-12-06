@@ -253,7 +253,8 @@ export default function GeoJSONWKTDocs() {
                   </p>
                   <p>
                     Geometry conversion is delegated to PostGIS through the
-                    shared <code className="font-mono">generate_geojson</code>{' '}
+                    shared{' '}
+                    <code className="font-mono">geo.generate_geojson</code>{' '}
                     function, keeping parsing and coordinate serialization in
                     the database layer.
                   </p>
