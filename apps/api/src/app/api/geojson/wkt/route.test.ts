@@ -77,7 +77,7 @@ describe('GeoJSON WKT API', () => {
 
     expect(response.status).toBe(200)
     expectRfc7946FeatureCollection(data)
-    expect(sqlText).toContain('generate_geojson')
+    expect(sqlText).toContain('geo.generate_geojson')
     expect(sqlCall.slice(1)).toEqual([
       JSON.stringify([
         {

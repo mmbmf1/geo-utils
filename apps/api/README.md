@@ -195,6 +195,12 @@ The API uses a consistent error response format for all error cases:
 - All WKT strings must be valid geometry formats
 - `properties` must be an array of valid field names (if provided)
 
+## Database
+
+Postgres functions live in the **`geo`** schema: `geo.calculate_distance` and
+`geo.generate_geojson`. Migrations and apply instructions are in
+[`sql/README.md`](../../sql/README.md) at the repo root.
+
 ## Testing
 
 The standard API test suite uses mocked database responses for fast route and

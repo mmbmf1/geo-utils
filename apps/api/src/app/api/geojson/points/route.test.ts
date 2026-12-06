@@ -66,7 +66,7 @@ describe('GeoJSON Points API', () => {
     expect(response.status).toBe(200)
     expectRfc7946FeatureCollection(data)
     expect(data.features[0].geometry.type).toBe('Point')
-    expect(sqlText).toContain('generate_geojson')
+    expect(sqlText).toContain('geo.generate_geojson')
     expect(sqlCall.slice(1)).toEqual([
       JSON.stringify([{ name: 'Null Island', lat: 0, lng: 0 }]),
       'lat',

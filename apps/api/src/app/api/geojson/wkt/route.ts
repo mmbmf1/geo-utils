@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
     }
 
     const result = await sql`
-      SELECT generate_geojson(
+      SELECT geo.generate_geojson(
         ${JSON.stringify(body.data)}::jsonb,
         'wkt',
         NULL,
